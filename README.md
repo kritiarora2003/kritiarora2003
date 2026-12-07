@@ -3,7 +3,6 @@
 A curious, deep diver CS student from India. 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-arora--kriti-blue?logo=linkedin&style=flat)](https://www.linkedin.com/in/arora-kriti/)  
-[![GitHub](https://img.shields.io/badge/GitHub-kritiarora2003-black?logo=github&style=flat)](https://github.com/kritiarora2003)  
 [![Email](https://img.shields.io/badge/Email-kritiarora002%40gmail.com-red?logo=gmail&style=flat)](mailto:kritiarora002@gmail.com)  
 
 ---
